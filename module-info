@@ -1,0 +1,12 @@
+Created a typical Terraform structure for AWS S3 with modules:
+
+mm-code/
+├── main.tf                    # Root module configuration
+├── variables.tf               # Root module variables
+├── outputs.tf                 # Root module outputs
+├── terraform.tfvars.example   # Example variables file
+└── modules/
+    └── s3/
+        ├── main.tf            # S3 module resources
+        ├── variables.tf       # S3 module variables
+        └── outputs.tf         # S3 module outpuuts
